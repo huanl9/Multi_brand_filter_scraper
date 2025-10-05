@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Virtual environments
+.env
+.venv
+venv/
+ENV/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Tools
+.ipynb_checkpoints/
+
+# Drivers / binaries (optional)
+chromedriver*
+geckodriver*
+
+# Example Excel files are intentionally kept (do NOT ignore .xlsx)
